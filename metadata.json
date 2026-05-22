@@ -1,0 +1,6 @@
+{
+  "name": "FocusFlow",
+  "description": "A supportive friend for your ADHD brain, designed to work with your energy, not against it.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
